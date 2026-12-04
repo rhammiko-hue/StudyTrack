@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<h1>Verify email</h1><form method="post" class="panel"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="primary">Confirm email verification</button></form>{% endblock %}

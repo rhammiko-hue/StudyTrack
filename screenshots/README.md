@@ -1,0 +1,2 @@
+# Evidence collection
+Create folders 00-initial-setup, 01-planning, 02-requirements, 03-design, 04-implementation, 05-testing, 06-documentation, 07-final-application. Capture every actual prompt (multiple numbered parts if necessary), responses, approvals, failures, corrections, actual CI and application screens. Redact secrets and personal details. No screenshots have been generated as evidence in this archive.
